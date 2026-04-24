@@ -1,0 +1,20 @@
+{
+  "name": "pulse-accra",
+  "version": "1.0.0",
+  "description": "Real-time traffic intelligence app for Accra",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^8.0.10"
+  },
+  "type": "module"
+}

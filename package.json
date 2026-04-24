@@ -1,0 +1,17 @@
+{
+  "name": "traffix-by-del",
+  "version": "1.0.0",
+  "description": "Real-time traffic intelligence for Accra",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "dev:client": "npm run dev -w client",
+    "dev:server": "npm run dev -w server",
+    "build": "npm run build -w client",
+    "start": "npm start -w server"
+  }
+}
